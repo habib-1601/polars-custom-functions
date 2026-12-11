@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "polars-dropnulls"
+version = "0.1.0"
+description = "pandas-style dropna for Polars (DataFrame and LazyFrame): drop rows or columns by null count."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["polars>=1.41"]
+authors = [{ name = "MD Hasibul Habib" }]
+keywords = ["polars", "dropna", "null", "missing-values", "dataframe", "lazyframe", "pandas", "drop_nulls"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/habib-1601/polars-custom-functions/tree/main/polars-dropnulls"
+Repository = "https://github.com/habib-1601/polars-custom-functions"
+Issues = "https://github.com/habib-1601/polars-custom-functions/issues"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
